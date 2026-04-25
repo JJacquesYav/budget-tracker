@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1776960156634,
+    "type": "expense",
+    "amount": 123,
+    "category": "Housing",
+    "description": "aa",
+    "date": "2026-04-23"
+  },
+  {
+    "id": 1776960170853,
+    "type": "income",
+    "amount": 1000,
+    "category": "Other Income",
+    "description": "aa",
+    "date": "2026-04-23"
+  }
+]

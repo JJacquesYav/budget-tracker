@@ -2,6 +2,12 @@
 
 A full-stack personal finance web application for tracking income and expenses, built with React and Node.js.
 
+## Project Management
+
+Task tracking is managed via GitHub Projects:
+[Budget Tracker Board](https://github.com/JJacquesYav/budget-tracker/projects)
+
+
 ## Features
 
 - Add income and expense transactions with categories, descriptions, and dates

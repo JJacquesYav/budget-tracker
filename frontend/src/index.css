@@ -1,0 +1,63 @@
+:root {
+  --bg-primary: #0d0f14;
+  --bg-secondary: #141720;
+  --bg-card: #1a1d27;
+  --bg-hover: #1f2335;
+  --border: #2a2d3e;
+  --border-light: #353850;
+
+  --gold: #c9a84c;
+  --gold-light: #e2c16e;
+  --gold-dim: rgba(201, 168, 76, 0.15);
+
+  --income: #4caf82;
+  --income-dim: rgba(76, 175, 130, 0.12);
+  --expense: #e05c6a;
+  --expense-dim: rgba(224, 92, 106, 0.12);
+
+  --text-primary: #e8eaf0;
+  --text-secondary: #8b8fa8;
+  --text-dim: #5a5e78;
+
+  --font-display: 'Playfair Display', serif;
+  --font-mono: 'DM Mono', monospace;
+  --font-body: 'DM Sans', sans-serif;
+
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+  --shadow-gold: 0 0 30px rgba(201, 168, 76, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: var(--border-light); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-dim); }
+
+button {
+  cursor: pointer;
+  font-family: var(--font-body);
+  border: none;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+input, select, textarea {
+  font-family: var(--font-body);
+  outline: none;
+}
